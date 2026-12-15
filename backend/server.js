@@ -78,13 +78,9 @@ async function startServer() {
         console.log("MongoDB Connected Successfully");
 
         // Start HTTP and Socket.IO server
-        server.listen(PORT, "127.0.0.1", () => {
-
-            console.log(
-                `NoteNest running at http://127.0.0.1:${PORT}`
-            );
-
-        });
+        server.listen(PORT, "0.0.0.0", () => {
+    console.log(`NoteNest running on port ${PORT}`);
+});
 
     } catch (error) {
 
